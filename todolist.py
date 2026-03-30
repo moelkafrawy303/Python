@@ -1,9 +1,11 @@
+import pyfiglet
 def showMenu():
-    print("1""add task :   ")
-    print("2""show tasks : ")
-    print("3""delete tasks : ")
-    print("4""Exit")
+    print("1) add task :   ")
+    print("2) show tasks : ")
+    print("3) delete tasks : ")
+    print("4) Exit")
 task = []
+print(pyfiglet.figlet_format("Kafroo"))
 showMenu()
 while True:
  choise =input("please enter your choise : ")
@@ -25,4 +27,8 @@ while True:
  else :
     print ("invalid choise ")
 
-    break       
+    break
+ print(50*"*") 
+ showMenu()
+ print(50*"*")
+       
